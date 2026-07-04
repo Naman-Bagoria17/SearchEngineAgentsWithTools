@@ -1,0 +1,25 @@
+----Tools-----
+Tools are interfaces that an agent, chain, or LLM can use to interact with the world. They combine a few things:
+- The name of the tool
+- A description of what the tool is
+- JSON schema of what the inputs to the tool are
+- The function to call
+- Whether the result of a tool should be returned directly to the user  
+
+
+----Agents-----
+An Agent is an AI system that uses an LLM as its brain and can decide when and how to use external tools to complete a task.
+
+Think of it like this:
+- LLM = Brain → Understands language, reasons, plans, and generates text.   
+- Tools = Hands → Perform actions the LLM cannot do by itself (search the web, query a database, run Python code, call APIs, send emails, use a calculator, etc.).
+- Agent = Brain + Hands + Decision-making → It decides which tools to use, in what order, and combines their results to solve the user's request.
+
+Example:
+User: "What's the weather in Delhi today, and should I carry an umbrella?"
+- The LLM understands the request.  
+- The Agent realizes it doesn't know today's weather.  
+- It calls a Weather API tool.  
+- The tool returns: "28°C, 90% chance of rain."  
+- The LLM interprets the result.  
+- The Agent replies: "Yes, you should carry an umbrella because rain is very likely. 
